@@ -1,0 +1,1 @@
+chrome-extension://bcldpajlbkdgkemcjdmghmhjdchbnmhm/content-ui/index.iife.js
